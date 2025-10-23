@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{application :: layout(~{::content})}">
+<body>
+<div th:fragment="content">
+  <div class="flex flex-col items-center justify-center gap-8 mt-16">
+    <h2 class="text-xl font-semibold">Welcome to Pega Entity Builder</h2>
+    <a href="/create" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded shadow">
+      Create New Pega Entity
+    </a>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Pega Entity Builder Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen font-sans">
+
+<header class="bg-white shadow p-4 flex justify-between items-center">
+  <h1 class="text-2xl font-bold text-gray-800">Pega Entity Builder Studio</h1>
+  <a href="/" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded">Home</a>
+</header>
+
+<main class="p-6" th:fragment="layout(content)">
+  <!-- Тук влиза съдържанието от другите страници -->
+  <div th:insert="${content}"></div>
+</main>
+
+</body>
+</html>
