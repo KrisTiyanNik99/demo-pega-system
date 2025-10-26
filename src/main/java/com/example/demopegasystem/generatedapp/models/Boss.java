@@ -54,5 +54,4 @@ public Boolean getIsOnBoard() {
 public void setIsOnBoard(Boolean isOnBoard) {
    this.isOnBoard = isOnBoard;
 }
-
 }

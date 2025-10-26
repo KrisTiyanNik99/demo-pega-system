@@ -30,7 +30,7 @@ public class PegaDynamicLoader {
         );
         if (result != 0) {
             throw new RuntimeException("Compilation failed for file: " + javaFilePath);
-        }
+        } 
 
         String fullClassName = packageName + "." + className;
 

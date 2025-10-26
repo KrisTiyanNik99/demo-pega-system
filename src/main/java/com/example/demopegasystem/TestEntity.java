@@ -21,18 +21,18 @@ public class TestEntity implements CommandLineRunner {
     @Override
     public void run(String... args) throws Exception {
         System.out.println("🔧 Starting entity generation test...");
-        String className = "Car";
+        String className = "Kur";
 
         PegaEntityContext pegaEntityContext = new PegaEntityContext();
         Class<?> clazz = builder.generateEntity(className, List.of(
-                new PegaFieldDefinition("name", PegaFieldType.STRING),
-                new PegaFieldDefinition("position", PegaFieldType.STRING),
-                new PegaFieldDefinition("salary", PegaFieldType.DOUBLE),
-                new PegaFieldDefinition("stars", PegaFieldType.INTEGER),
-                new PegaFieldDefinition("isOnBoard", PegaFieldType.BOOLEAN)
+                new PegaFieldDefinition("length", PegaFieldType.DOUBLE),
+                new PegaFieldDefinition("girth", PegaFieldType.DOUBLE),
+                new PegaFieldDefinition("functionality", PegaFieldType.STRING),
+                new PegaFieldDefinition("type", PegaFieldType.INTEGER),
+                new PegaFieldDefinition("status", PegaFieldType.INTEGER)
         ));
 
-        /*
+        /* 
         * Когато се компилира и в после динамично зарежда даден клас с нов URLClassLoader, той:
         * се зарежда в отделен ClassLoader, различен от този на Spring Boot, следователно има собствено копие на
         * PegaEntity.class анотацията и при проверка "clazz.isAnnotationPresent(PegaEntity.class) връща false"
@@ -41,6 +41,6 @@ public class TestEntity implements CommandLineRunner {
 
         pegaEntityContext.getEntity(className);
 
-        System.out.println("✅ Entity generation complete.");
+        System.out.println("Entity generation complete.");
     }
 }
